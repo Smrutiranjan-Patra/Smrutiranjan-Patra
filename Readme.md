@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://portfolio-smrutiranjan.netlify.app/"><img src="./assets/header.svg" width="100%" alt="Smrutiranjan Patra, AI-Powered Full Stack Developer. Focus: LLM features with RAG, Python and Flask APIs, async pipelines, React and Next.js. 14 repositories, 344 contributions in 2026." /></a>
+<a href="https://portfolio-smrutiranjan.netlify.app/"><img src="./assets/header.svg" width="100%" alt="Smrutiranjan Patra, AI-Powered Full Stack Developer. Focus: LLM features with RAG, Python and Flask APIs, async pipelines, React and Next.js. Includes an ASCII portrait." /></a>
 
 <a href="https://portfolio-smrutiranjan.netlify.app/"><kbd>&nbsp;./portfolio&nbsp;</kbd></a>
 <a href="https://portfolio-smrutiranjan.netlify.app/Smrutiranjan_Patra_Resume.pdf"><kbd>&nbsp;resume.pdf&nbsp;</kbd></a>
