@@ -13,14 +13,6 @@
 
 I build web applications end to end, from Python APIs and async pipelines to React interfaces, and bring LLMs into the products I ship. By day I work on **DCKAP Integrator**, an iPaaS platform that moves data between ERPs, e-commerce storefronts and EDI partners.
 
-### Explore
-
-Click a command to run it.
-
-<details>
-<summary><code>$ git log --career</code></summary>
-<br>
-
 | When | Role | Where |
 | :-- | :-- | :-- |
 | Jul 2024 – now | **Product Developer II** | DCKAP Technologies |
