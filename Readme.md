@@ -1,9 +1,9 @@
 <div align="center">
 
-<a href="https://portfolio-smrutiranjan.netlify.app/"><img src="./assets/header.svg" width="100%" alt="Smrutiranjan Patra, AI-Powered Full Stack Developer. Focus: LLM features with RAG, Python and Flask APIs, async pipelines, React and Next.js. Includes an ASCII portrait." /></a>
+<a href="https://smrutiranjan.runs-on.dev/"><img src="./assets/header.svg" width="100%" alt="Smrutiranjan Patra, AI-Powered Full Stack Developer. Focus: LLM features with RAG, Python and Flask APIs, async pipelines, React and Next.js. Includes an ASCII portrait." /></a>
 
-<a href="https://portfolio-smrutiranjan.netlify.app/"><kbd>&nbsp;./portfolio&nbsp;</kbd></a>
-<a href="https://portfolio-smrutiranjan.netlify.app/Smrutiranjan_Patra_Resume.pdf"><kbd>&nbsp;resume.pdf&nbsp;</kbd></a>
+<a href="https://smrutiranjan.runs-on.dev/"><kbd>&nbsp;./portfolio&nbsp;</kbd></a>
+<a href="https://smrutiranjan.runs-on.dev/Smrutiranjan_Patra_Resume.pdf"><kbd>&nbsp;resume.pdf&nbsp;</kbd></a>
 <a href="https://linkedin.com/in/smrutiranjan-patra-07385b1bb"><kbd>&nbsp;linkedin&nbsp;</kbd></a>
 <a href="https://medium.com/@guessme.smruti"><kbd>&nbsp;medium&nbsp;</kbd></a>
 <a href="https://twitter.com/smrutir04608196"><kbd>&nbsp;twitter&nbsp;</kbd></a>
@@ -75,7 +75,7 @@ What I've shipped in my current role:
 
 Rusty is the AI assistant I built for my portfolio. Ask it anything about my experience or projects.
 
-**[Open the portfolio and chat with Rusty →](https://portfolio-smrutiranjan.netlify.app/)**
+**[Open the portfolio and chat with Rusty →](https://smrutiranjan.runs-on.dev/)**
 
 </details>
 
